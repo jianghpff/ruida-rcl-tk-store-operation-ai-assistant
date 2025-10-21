@@ -1,0 +1,10 @@
+{
+    "extensionName": {
+        "message": "RCL for Tiktok",
+        "description": "Name of the extension."
+    },
+    "extensionDescription": {
+        "message": "RCL",
+        "description": "Description of the extension."
+    }
+}
